@@ -1,2 +1,2 @@
 # .github
-My .github repository
+Gam's .github repo.
